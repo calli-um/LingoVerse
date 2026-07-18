@@ -1,0 +1,45 @@
+name: project
+description: A new Flutter project.
+
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.18.4 <3.0.0'
+
+dependencies:
+  device_preview: ^1.1.0
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.1.0
+  cupertino_icons: ^1.0.2
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  google_fonts: ^6.0.0
+  speech_to_text: ^6.3.0
+  flutter_tts: ^3.5.0
+  fl_chart: ^0.63.0
+  url_launcher: ^6.1.11
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^2.0.0
+
+flutter:
+  assets:
+    - assets/mascot_main.png
+    - assets/mascot_login_signup_loading.png
+    - assets/mascot_quiz.png
+    - assets/mascot_learn.png
+    - assets/mascot2.png
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/Poppins-Regular.ttf
+        - asset: assets/Poppins-Bold.ttf
+          weight: 700
+  uses-material-design: true
